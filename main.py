@@ -1,0 +1,1 @@
+print("Salom mening ismim Axmadjonov Abdulhamid yoshim 2011 yilda tugilganman yoshim 14da aprel oyining 2 sanasida tugilganman hozirda mars IT school da IT ni organmoqdaman.")
